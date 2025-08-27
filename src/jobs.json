@@ -83,6 +83,90 @@
         "contactEmail": "contact@ipsumlorem.com",
         "contactPhone": "555-555-5555"
       }
+    },
+    {
+      "id": "7",
+      "title": "React Front-End Engineer",
+      "type": "Full-Time",
+      "location": "Seattle, WA",
+      "description": "We’re looking for a React Front-End Engineer to join our agile team in Seattle. You'll be working on high-performance applications with a focus on speed and user experience. Experience with React Hooks and RESTful APIs is a plus.",
+      "salary": "$85K - $95K",
+      "company": {
+        "name": "Nimbus Dev Co.",
+        "description": "Nimbus Dev Co. is a fast-growing software company specializing in scalable cloud-based applications. We value innovation, teamwork, and continuous learning.",
+        "contactEmail": "jobs@nimbusdevco.com",
+        "contactPhone": "555-123-4567"
+      }
+    },
+    {
+      "id": "8",
+      "title": "Junior React Developer",
+      "type": "Contract",
+      "location": "Denver, CO",
+      "description": "An exciting contract opportunity for a Junior React Developer to assist in building dynamic web interfaces. Ideal for someone with 1-2 years of experience and a hunger to learn in a startup environment.",
+      "salary": "$50K - $60K",
+      "company": {
+        "name": "CodeSpring Labs",
+        "description": "CodeSpring Labs is a small but mighty development studio focusing on front-end technologies and rapid prototyping for startups.",
+        "contactEmail": "recruitment@codespringlabs.io",
+        "contactPhone": "555-987-6543"
+      }
+    },
+    {
+      "id": "9",
+      "title": "Lead Front-End Developer (React)",
+      "type": "Full-Time",
+      "location": "Austin, TX",
+      "description": "We are seeking a Lead Front-End Developer to drive the architecture of our front-end stack. You’ll work closely with product and design teams to build exceptional user experiences using React and TypeScript.",
+      "salary": "$110K - $130K",
+      "company": {
+        "name": "Brightwave Tech",
+        "description": "Brightwave Tech provides cutting-edge SaaS solutions for the education sector, focusing on scalability and user-centric design.",
+        "contactEmail": "hr@brightwavetech.com",
+        "contactPhone": "555-321-6789"
+      }
+    },
+    {
+      "id": "10",
+      "title": "Remote React Developer",
+      "type": "Remote",
+      "location": "Remote",
+      "description": "We're looking for a fully remote React Developer to join our international development team. The ideal candidate is a self-starter with strong communication skills and deep knowledge of the React ecosystem.",
+      "salary": "$90K - $100K",
+      "company": {
+        "name": "NetCore Labs",
+        "description": "NetCore Labs is a remote-first software consultancy working with clients worldwide to deliver high-quality digital experiences.",
+        "contactEmail": "careers@netcorelabs.dev",
+        "contactPhone": "555-888-0000"
+      }
+    },
+    {
+      "id": "11",
+      "title": "React Developer Intern",
+      "type": "Internship",
+      "location": "Chicago, IL",
+      "description": "We are offering a paid internship for aspiring React developers. Gain hands-on experience by working on real-world projects under the mentorship of senior developers.",
+      "salary": "$20/hr",
+      "company": {
+        "name": "PixelForge Studios",
+        "description": "PixelForge Studios is a creative tech agency focusing on immersive web experiences and modern UI design. We are passionate about nurturing new talent.",
+        "contactEmail": "internships@pixelforge.com",
+        "contactPhone": "555-444-1212"
+      }
+    },
+    {
+      "id": "12",
+      "title": "Senior React Developer (Next.js)",
+      "type": "Full-Time",
+      "location": "San Francisco, CA",
+      "description": "We are looking for a Senior React Developer with experience in Next.js to lead the development of our high-traffic web platform. You will work closely with designers, back-end engineers, and product managers to build scalable and performant web applications.",
+      "salary": "$120K - $140K",
+      "company": {
+        "name": "Zenith Digital",
+        "description": "Zenith Digital is a cutting-edge software company delivering enterprise web solutions to Fortune 500 clients. Our team thrives on innovation, collaboration, and a commitment to engineering excellence.",
+        "contactEmail": "careers@zenithdigital.io",
+        "contactPhone": "555-777-9999"
+      }
     }
   ]
 }

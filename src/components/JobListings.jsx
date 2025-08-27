@@ -5,6 +5,7 @@ import Spinner from "./Spinner";
 const JobListings = ({ isHome = false }) => {
   const [jobs, setJobs] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [pages, setPages] = useState(1);
 
   useEffect(() => {
     const fetchJobs = async () => {
@@ -39,6 +40,14 @@ const JobListings = ({ isHome = false }) => {
           </div>
         )}
       </div>
+      <div className="flex justify-center items-center mt-10 gap-2">
+      <button className="h-[36px] bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded-lg text-center text-sm cursor-pointer">
+        Previous
+      </button>
+      <button className="h-[36px] bg-indigo-500 hover:bg-indigo-600 text-white px-4 py-2 rounded-lg text-center text-sm cursor-pointer">
+        Next
+      </button>
+    </div>
     </section>
   );
 };
